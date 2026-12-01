@@ -1,0 +1,105 @@
+{
+ "episodios": [
+  {
+   "inicio": "11:48:46",
+   "fim": "11:51:41",
+   "dur_min": 2.9,
+   "vib_max": 6.43
+  },
+  {
+   "inicio": "12:16:55",
+   "fim": "12:17:13",
+   "dur_min": 0.3,
+   "vib_max": 5.56
+  },
+  {
+   "inicio": "12:21:23",
+   "fim": "12:21:58",
+   "dur_min": 0.6,
+   "vib_max": 6.37
+  },
+  {
+   "inicio": "13:12:36",
+   "fim": "13:15:18",
+   "dur_min": 2.7,
+   "vib_max": 7.73
+  },
+  {
+   "inicio": "13:44:36",
+   "fim": "14:00:29",
+   "dur_min": 15.9,
+   "vib_max": 7.52
+  }
+ ],
+ "ajustes": {
+  "Ajuste_A_sensivel": {
+   "pct_reg_alerta": 75.79005986356675,
+   "pct_reg_anom": 50.647361826534876,
+   "pct_tempo_alerta": 53.08260238353485,
+   "pct_tempo_anom": 13.087695484850379,
+   "atraso_s_por_episodio": [
+    4.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "retorno_normal_min_apos_fim": [
+    49.1,
+    23.6,
+    18.9,
+    71.1,
+    26.0
+   ],
+   "transicoes_status": 16,
+   "min_alerta_fora_episodios": 103.5
+  },
+  "Ajuste_B_intermediario": {
+   "pct_reg_alerta": 57.28804120840875,
+   "pct_reg_anom": 39.161910065432274,
+   "pct_tempo_alerta": 18.49776572169857,
+   "pct_tempo_anom": 10.144664747871445,
+   "atraso_s_por_episodio": [
+    7.0,
+    3.0,
+    0.0,
+    5.3,
+    2.5
+   ],
+   "retorno_normal_min_apos_fim": [
+    2.3,
+    7.4,
+    2.6,
+    6.4,
+    6.2
+   ],
+   "transicoes_status": 20,
+   "min_alerta_fora_episodios": 21.7
+  },
+  "Ajuste_C_conservador": {
+   "pct_reg_alerta": 41.69567033273005,
+   "pct_reg_anom": 32.354169567033274,
+   "pct_tempo_alerta": 10.793852365166925,
+   "pct_tempo_anom": 8.41040187901972,
+   "atraso_s_por_episodio": [
+    13.0,
+    13.5,
+    10.0,
+    11.0,
+    8.5
+   ],
+   "retorno_normal_min_apos_fim": [
+    0.0,
+    0.2,
+    1.6,
+    1.6,
+    1.8
+   ],
+   "transicoes_status": 18,
+   "min_alerta_fora_episodios": 5.1
+  }
+ },
+ "n_registros": 7183,
+ "duracao_h": 3.95,
+ "tempo_iso_alarme_pct": 8.53260396897708
+}
